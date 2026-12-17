@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<rect width="100%" height="100%" fill="#1c0a0e"/>
+<text x="24" y="34" fill="#fb7185" font-family="system-ui" font-size="20" font-weight="bold">ARA 1239 · Preventive savings per year (USD)</text>
+<text x="24" y="74" fill="#fff1f2" font-family="system-ui" font-size="15">Press P-01</text><rect x="170" y="56" width="620" height="24" rx="12" fill="#ffffff22"/><rect x="330.0" y="56" width="460.0" height="24" rx="12" fill="#fb7185"/><text x="800" y="74" fill="#fff1f2" font-family="system-ui" font-size="15">$23010</text>
+<text x="24" y="118" fill="#fff1f2" font-family="system-ui" font-size="15">Oven O-03</text><rect x="170" y="100" width="620" height="24" rx="12" fill="#ffffff22"/><rect x="330.0" y="100" width="237.9" height="24" rx="12" fill="#fb7185"/><text x="800" y="118" fill="#fff1f2" font-family="system-ui" font-size="15">$11900</text>
+<text x="24" y="162" fill="#fff1f2" font-family="system-ui" font-size="15">Pump B-04</text><rect x="170" y="144" width="620" height="24" rx="12" fill="#ffffff22"/><rect x="330.0" y="144" width="96.0" height="24" rx="12" fill="#fb7185"/><text x="800" y="162" fill="#fff1f2" font-family="system-ui" font-size="15">$4800</text>
+<text x="24" y="206" fill="#fff1f2" font-family="system-ui" font-size="15">Mixer M-06</text><rect x="170" y="188" width="620" height="24" rx="12" fill="#ffffff22"/><rect x="330.0" y="188" width="0.0" height="24" rx="12" fill="#fb7185"/><text x="800" y="206" fill="#fff1f2" font-family="system-ui" font-size="15">$0</text>
+<text x="24" y="250" fill="#fff1f2" font-family="system-ui" font-size="15">Crane C-05</text><rect x="170" y="232" width="620" height="24" rx="12" fill="#ffffff22"/><rect x="255.2" y="232" width="74.8" height="24" rx="12" fill="#f43f5e"/><text x="800" y="250" fill="#fff1f2" font-family="system-ui" font-size="15">$-3740</text>
+</svg>
