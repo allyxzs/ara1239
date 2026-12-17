@@ -1,0 +1,22 @@
+{
+  "scenarios": [
+    {
+      "name": "Press P-01",
+      "failuresPerYear": 6,
+      "downtimeHours": 8,
+      "costPerDowntimeHour": 900,
+      "repairCostPerFailure": 2500,
+      "preventiveCostPerYear": 9000,
+      "preventiveReductionPct": 55
+    },
+    {
+      "name": "Crane C-05",
+      "failuresPerYear": 3,
+      "downtimeHours": 12,
+      "costPerDowntimeHour": 700,
+      "repairCostPerFailure": 3000,
+      "preventiveCostPerYear": 14000,
+      "preventiveReductionPct": 30
+    }
+  ]
+}
